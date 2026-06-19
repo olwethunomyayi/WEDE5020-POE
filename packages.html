@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<!-- Packages page -->
+<html lang="en-ZA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Meta description -->
+    <meta name="description" content="Clean Q Bins packages: weekly, biweekly, and monthly bin cleaning plans from R70 per bin. No lock-in contracts. Goodwood, Cape Town.">
+    <!-- Meta keywords -->
+    <meta name="keywords" content="bin cleaning packages, wheelie bin washing prices, weekly bin clean, monthly bin wash, Goodwood bin cleaning plans">
+    <title>Packages | Clean Q Bins – Affordable Bin Cleaning Plans</title>
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <!-- Logo -->
+        <p><a href="index.html"><img src="images/cleanqbins-logo.png" width="150" alt="Clean Q Bins logo"></a></p>
+        <!-- Hamburger menu button -->
+        <button class="menu-toggle" aria-label="Toggle navigation">&#9776;</button>
+        <!-- Main navigation -->
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="packages.html" aria-current="page">Packages</a></li>
+                <li><a href="booking.html">Book Now</a></li>
+                <li><a href="enquiry.html">Enquire</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page content wrapper -->
+    <div class="page-wrapper">
+        <!-- Main content -->
+        <main id="main-content">
+            <article>
+                <!-- Page heading -->
+                <header>
+                    <h1>Our Packages</h1>
+                    <p>Pick a plan that suits your needs. All packages are priced per bin per month. Cancel anytime, no lock-in contracts.</p>
+                </header>
+
+                <!-- Tab navigation for packages -->
+                <div class="tab-group">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" data-tab="tab-weekly">Weekly</button>
+                        <button class="tab-btn" data-tab="tab-biweekly">Biweekly</button>
+                        <button class="tab-btn" data-tab="tab-monthly">Monthly</button>
+                    </div>
+
+                    <!-- Weekly tab -->
+                    <div class="tab-content active" id="tab-weekly">
+                        <section aria-labelledby="weekly-heading" class="card package-highlight">
+                            <h2 id="weekly-heading">Weekly Clean – R130 per bin / month</h2>
+                            <figure>
+                                <img src="images/smelly-bin-worker.png" alt="Worker holding his nose next to a smelly bin">
+                            </figure>
+                            <p>Our most popular option. Your bin is cleaned every week after municipal collection, so it never builds up grime or odour.</p>
+                            <ul>
+                                <li>Cleaned weekly (4 cleans per month)</li>
+                                <li>Odour-free after every wash</li>
+                                <li>Sanitised inside, outside, lid, and handles</li>
+                                <li>Best value per clean</li>
+                                <li>Ideal for households with pets, nappies, or food waste</li>
+                            </ul>
+                            <form action="booking.html" method="get">
+                                <input type="hidden" name="package" value="Weekly Clean">
+                                <input type="hidden" name="price" value="130">
+                                <div class="form-group">
+                                    <label for="weekly-bins">Number of bins:</label>
+                                    <input type="number" id="weekly-bins" name="bins" min="1" value="1">
+                                </div>
+                                <div class="form-group">
+                                    <label for="weekly-plan">Plan type:</label>
+                                    <select id="weekly-plan" name="plan">
+                                        <option value="Monthly subscription">Monthly subscription (recurring)</option>
+                                        <option value="Month-to-month">Month-to-month (once-off)</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <button type="submit">Add to Cart</button>
+                                </div>
+                            </form>
+                        </section>
+                    </div>
+
+                    <!-- Biweekly tab -->
+                    <div class="tab-content" id="tab-biweekly">
+                        <section aria-labelledby="biweekly-heading" class="card">
+                            <h2 id="biweekly-heading">Biweekly Clean – R100 per bin / month</h2>
+                            <figure>
+                                <img src="images/bin-worker-arms-crossed.png" alt="Bin cleaning worker standing confidently with arms crossed next to a bin">
+                            </figure>
+                            <p>A solid middle ground. Your bin gets a thorough clean every two weeks, keeping things fresh without the weekly commitment.</p>
+                            <ul>
+                                <li>Cleaned twice a month</li>
+                                <li>Odour-free after every wash</li>
+                                <li>Sanitised inside, outside, lid, and handles</li>
+                                <li>Great for smaller households or light waste</li>
+                                <li>Flexible upgrade to weekly at any time</li>
+                            </ul>
+                            <form action="booking.html" method="get">
+                                <input type="hidden" name="package" value="Biweekly Clean">
+                                <input type="hidden" name="price" value="100">
+                                <div class="form-group">
+                                    <label for="biweekly-bins">Number of bins:</label>
+                                    <input type="number" id="biweekly-bins" name="bins" min="1" value="1">
+                                </div>
+                                <div class="form-group">
+                                    <label for="biweekly-plan">Plan type:</label>
+                                    <select id="biweekly-plan" name="plan">
+                                        <option value="Monthly subscription">Monthly subscription (recurring)</option>
+                                        <option value="Month-to-month">Month-to-month (once-off)</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <button type="submit">Add to Cart</button>
+                                </div>
+                            </form>
+                        </section>
+                    </div>
+
+                    <!-- Monthly tab -->
+                    <div class="tab-content" id="tab-monthly">
+                        <section aria-labelledby="monthly-heading" class="card">
+                            <h2 id="monthly-heading">Monthly Clean – R70 per bin / month</h2>
+                            <figure>
+                                <img src="images/bin-worker-thumbs-up.png" alt="Bin cleaning worker giving a thumbs up next to a bin">
+                            </figure>
+                            <p>The budget-friendly option. One deep clean per month to reset your bin and keep things under control.</p>
+                            <ul>
+                                <li>Cleaned once a month</li>
+                                <li>Odour-free after every wash</li>
+                                <li>Sanitised inside, outside, lid, and handles</li>
+                                <li>Perfect as a starting point or for low-usage bins</li>
+                                <li>Upgrade to biweekly or weekly whenever you need</li>
+                            </ul>
+                            <form action="booking.html" method="get">
+                                <input type="hidden" name="package" value="Monthly Clean">
+                                <input type="hidden" name="price" value="70">
+                                <div class="form-group">
+                                    <label for="monthly-bins">Number of bins:</label>
+                                    <input type="number" id="monthly-bins" name="bins" min="1" value="1">
+                                </div>
+                                <div class="form-group">
+                                    <label for="monthly-plan">Plan type:</label>
+                                    <select id="monthly-plan" name="plan">
+                                        <option value="Monthly subscription">Monthly subscription (recurring)</option>
+                                        <option value="Month-to-month">Month-to-month (once-off)</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <button type="submit">Add to Cart</button>
+                                </div>
+                            </form>
+                        </section>
+                    </div>
+                </div>
+
+                <hr>
+
+                <!-- Good to know section -->
+                <section aria-labelledby="notes-heading" class="fade-in">
+                    <h2 id="notes-heading">Good to Know</h2>
+                    <ul>
+                        <li>All prices are per bin per month, VAT inclusive</li>
+                        <li>No lock-in contracts, cancel or change your plan at any time</li>
+                        <li>Commercial and bulk pricing available on request</li>
+                        <li>Payment via card or EFT</li>
+                    </ul>
+                    <p>Questions? <a href="contact.html">Get in touch</a> or email <a href="mailto:cleanqbins@gmail.com">cleanqbins@gmail.com</a>.</p>
+                </section>
+            </article>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div>
+            <p>Follow us: <a href="https://www.facebook.com/cleanqbins">Facebook</a> &middot; <a href="https://www.instagram.com/cleanqbins">Instagram</a> &middot; <a href="https://www.twitter.com/cleanqbins">Twitter</a></p>
+            <p>&copy; 2026 Clean Q Bins. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
