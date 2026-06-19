@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<!-- Booking / checkout page -->
+<html lang="en-ZA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Meta description -->
+    <meta name="description" content="Book and pay for your Clean Q Bins wheelie bin washing subscription. Secure checkout with card or EFT payment options.">
+    <!-- Meta keywords -->
+    <meta name="keywords" content="book bin cleaning, bin washing checkout, Clean Q Bins payment, wheelie bin subscription Goodwood">
+    <title>Book Now | Clean Q Bins – Checkout</title>
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <!-- Logo -->
+        <p><a href="index.html"><img src="images/cleanqbins-logo.png" width="150" alt="Clean Q Bins logo"></a></p>
+        <!-- Hamburger menu button -->
+        <button class="menu-toggle" aria-label="Toggle navigation">&#9776;</button>
+        <!-- Main navigation -->
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="booking.html" aria-current="page">Book Now</a></li>
+                <li><a href="enquiry.html">Enquire</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page content wrapper -->
+    <div class="page-wrapper">
+        <!-- Main content -->
+        <main id="main-content">
+            <article>
+                <!-- Page heading -->
+                <header>
+                    <h1>Checkout</h1>
+                </header>
+
+                <!-- Order section -->
+                <section aria-labelledby="order-heading">
+                    <h2 id="order-heading">Your Order</h2>
+                    <p>Select your package, number of bins, and plan type below. If you already chose from the <a href="packages.html">packages page</a>, your selection will appear in the URL bar.</p>
+
+                    <form id="booking-form" novalidate>
+                        <!-- Package selection -->
+                        <div class="form-group">
+                            <label for="booking-package">Package</label>
+                            <select id="booking-package" name="package" required>
+                                <option value="">Select a package</option>
+                                <option value="Weekly Clean - R130/bin/month">Weekly Clean (R130/bin/month)</option>
+                                <option value="Biweekly Clean - R100/bin/month">Biweekly Clean (R100/bin/month)</option>
+                                <option value="Monthly Clean - R70/bin/month">Monthly Clean (R70/bin/month)</option>
+                            </select>
+                            <p class="error-message" id="package-error">Please select a package.</p>
+                        </div>
+
+                        <!-- Plan type -->
+                        <div class="form-group">
+                            <label for="booking-plan">Plan Type</label>
+                            <select id="booking-plan" name="plan_type" required>
+                                <option value="Monthly subscription">Monthly subscription (recurring)</option>
+                                <option value="Month-to-month">Month-to-month (once-off)</option>
+                            </select>
+                        </div>
+
+                        <!-- Number of bins -->
+                        <div class="form-group">
+                            <label for="booking-bins">Number of Bins</label>
+                            <input type="number" id="booking-bins" name="bins" min="1" value="1" required>
+                        </div>
+
+                        <hr>
+
+                        <!-- Billing details -->
+                        <h2>Billing Details</h2>
+
+                        <div class="form-group">
+                            <label for="full-name">Full Name</label>
+                            <input type="text" id="full-name" name="full_name" required autocomplete="name" minlength="2" placeholder="e.g. John Smith">
+                            <p class="error-message" id="full-name-error">Please enter your full name.</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required autocomplete="email" placeholder="e.g. john@example.com">
+                            <p class="error-message" id="email-error">Please enter a valid email address.</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="e.g. 021 555 1234" pattern="[0-9+\s\-()]{10,}">
+                            <p class="error-message" id="phone-error">Please enter a valid phone number (at least 10 digits).</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address">Service Address</label>
+                            <input type="text" id="address" name="address" required autocomplete="street-address" minlength="5" placeholder="e.g. 12 Main Road, Goodwood">
+                            <p class="error-message" id="address-error">Please enter your service address.</p>
+                        </div>
+
+                        <hr>
+
+                        <!-- Payment method -->
+                        <h2>Payment Method</h2>
+                        <div class="radio-group">
+                            <input type="radio" id="pay-card" name="payment_method" value="card" checked>
+                            <label for="pay-card"><strong>Pay by Card</strong></label>
+                            <input type="radio" id="pay-eft" name="payment_method" value="eft">
+                            <label for="pay-eft"><strong>Pay by EFT</strong></label>
+                        </div>
+
+                        <!-- Card details -->
+                        <fieldset id="card-fields">
+                            <legend>Card Details</legend>
+
+                            <div class="form-group">
+                                <label for="card-name">Name on Card</label>
+                                <input type="text" id="card-name" name="card_name" autocomplete="cc-name">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="card-number">Card Number</label>
+                                <input type="text" id="card-number" name="card_number" autocomplete="cc-number" maxlength="19" placeholder="1234 5678 9012 3456">
+                                <p class="error-message" id="card-number-error">Please enter a valid card number.</p>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="expiry">Expiry Date</label>
+                                <input type="text" id="expiry" name="expiry" autocomplete="cc-exp" maxlength="5" placeholder="MM/YY">
+                                <p class="error-message" id="expiry-error">Please enter a valid expiry date (MM/YY).</p>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="cvv">CVV</label>
+                                <input type="text" id="cvv" name="cvv" autocomplete="cc-csc" maxlength="4" placeholder="123">
+                                <p class="error-message" id="cvv-error">Please enter a valid CVV (3 or 4 digits).</p>
+                            </div>
+                        </fieldset>
+
+                        <!-- EFT details -->
+                        <fieldset id="eft-fields">
+                            <legend>EFT Details</legend>
+                            <p>If paying by EFT, use the following banking details:</p>
+                            <table>
+                                <tr>
+                                    <td><strong>Bank</strong></td>
+                                    <td>FNB (First National Bank)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Account Name</strong></td>
+                                    <td>Clean Q Bins</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Account Number</strong></td>
+                                    <td>62012345678</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Branch Code</strong></td>
+                                    <td>250655</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Reference</strong></td>
+                                    <td>Your full name + phone number</td>
+                                </tr>
+                            </table>
+                            <p>Send proof of payment to <a href="mailto:cleanqbins@gmail.com">cleanqbins@gmail.com</a>.</p>
+                        </fieldset>
+
+                        <hr>
+
+                        <!-- Submit button -->
+                        <div class="form-group">
+                            <button type="submit"><strong>Complete Payment</strong></button>
+                        </div>
+                    </form>
+
+                    <!-- Success message -->
+                    <div class="success-message" id="booking-success">
+                        <h3>Booking Confirmed</h3>
+                        <p>Thank you for your order! We will send a confirmation email shortly. If you have any questions, please <a href="contact.html">contact us</a>.</p>
+                    </div>
+                </section>
+            </article>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div>
+            <p>Follow us: <a href="https://www.facebook.com/cleanqbins">Facebook</a> &middot; <a href="https://www.instagram.com/cleanqbins">Instagram</a> &middot; <a href="https://www.twitter.com/cleanqbins">Twitter</a></p>
+            <p>&copy; 2026 Clean Q Bins. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
