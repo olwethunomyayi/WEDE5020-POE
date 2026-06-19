@@ -1,0 +1,4 @@
+# robots.txt for Clean Q Bins
+User-agent: *
+Allow: /
+Sitemap: https://www.cleanqbins.co.za/sitemap.xml

@@ -1,0 +1,8 @@
+# macOS metadata
+.DS_Store
+__MACOSX/
+._*
+
+# Editor directories
+.vscode/
+.idea/
